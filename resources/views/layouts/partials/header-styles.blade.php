@@ -573,15 +573,15 @@
       min-width: 0;
       max-width: 100%;
       justify-content: center;
-      padding: 5px 10px;
-      font-size: 0.68rem;
-      gap: 4px;
+      padding: 7px 14px;
+      font-size: 0.78rem;
+      gap: 5px;
       border-radius: 8px;
       background: rgba(255, 255, 255, 0.08);
     }
 
     #top-header .contact-chip i {
-      font-size: 0.8rem;
+      font-size: 0.92rem;
     }
 
     #top-header .contact-chip .chip-value {
@@ -608,13 +608,13 @@
     }
 
     #top-header .contact-chip {
-      font-size: 0.58rem;
-      padding: 4px 6px;
-      gap: 3px;
+      font-size: 0.68rem;
+      padding: 6px 10px;
+      gap: 4px;
     }
 
     #top-header .contact-chip i {
-      font-size: 0.72rem;
+      font-size: 0.85rem;
     }
 
     #header .logo img {
@@ -626,8 +626,8 @@
 
   @media (max-width: 360px) {
     #top-header .contact-chip {
-      font-size: 0.52rem;
-      padding: 4px 4px;
+      font-size: 0.62rem;
+      padding: 5px 8px;
     }
   }
 
@@ -738,20 +738,20 @@
   /* Keep logo just below the single-row contact bar on mobile */
   @media (max-width: 991.98px) {
     body:has(#hero) #header {
-      top: 42px;
+      top: 48px;
       padding-top: 4px;
     }
   }
 
   @media (max-width: 439px) {
     body:has(#hero) #header {
-      top: 38px;
+      top: 44px;
     }
   }
 
   @media (max-width: 360px) {
     body:has(#hero) #header {
-      top: 36px;
+      top: 42px;
     }
   }
 
