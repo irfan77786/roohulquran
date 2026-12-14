@@ -536,30 +536,44 @@
     }
   }
 
-  /* Tablet + mobile contact bar: compact 2-row grid (WA | WA / email) */
+  /* Tablet + mobile contact bar: number + email centered on one line */
   @media (max-width: 991.98px) {
     #top-header {
       padding: 6px 8px;
       overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
     }
 
     #top-header .container-fluid {
       padding-left: 4px;
       padding-right: 4px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     #top-header .contact-info {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4px 6px;
-      width: 100%;
-      align-items: stretch;
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      width: auto;
+      max-width: 100%;
+      margin: 0 auto;
     }
 
     #top-header .contact-chip {
-      width: 100%;
+      flex: 0 1 auto;
+      width: auto;
+      min-width: 0;
+      max-width: 100%;
       justify-content: center;
-      padding: 5px 6px;
+      padding: 5px 10px;
       font-size: 0.68rem;
       gap: 4px;
       border-radius: 8px;
@@ -570,10 +584,9 @@
       font-size: 0.8rem;
     }
 
-    #top-header .contact-email {
-      grid-column: 1 / -1;
-      padding: 4px 8px;
-      font-size: 0.66rem;
+    #top-header .contact-chip .chip-value {
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     #top-header .chip-value-us-full {
@@ -590,18 +603,18 @@
       padding: 5px 4px;
     }
 
+    #top-header .contact-info {
+      gap: 4px;
+    }
+
     #top-header .contact-chip {
-      font-size: 0.62rem;
-      padding: 4px 4px;
+      font-size: 0.58rem;
+      padding: 4px 6px;
       gap: 3px;
     }
 
     #top-header .contact-chip i {
-      font-size: 0.75rem;
-    }
-
-    #top-header .contact-email {
-      font-size: 0.6rem;
+      font-size: 0.72rem;
     }
 
     #header .logo img {
@@ -613,11 +626,8 @@
 
   @media (max-width: 360px) {
     #top-header .contact-chip {
-      font-size: 0.56rem;
-    }
-
-    #top-header .contact-email {
-      font-size: 0.55rem;
+      font-size: 0.52rem;
+      padding: 4px 4px;
     }
   }
 
@@ -725,23 +735,23 @@
     }
   }
 
-  /* Keep logo below the 2-row contact bar on mobile */
+  /* Keep logo just below the single-row contact bar on mobile */
   @media (max-width: 991.98px) {
     body:has(#hero) #header {
-      top: 68px;
+      top: 42px;
       padding-top: 4px;
     }
   }
 
   @media (max-width: 439px) {
     body:has(#hero) #header {
-      top: 62px;
+      top: 38px;
     }
   }
 
   @media (max-width: 360px) {
     body:has(#hero) #header {
-      top: 58px;
+      top: 36px;
     }
   }
 
