@@ -91,11 +91,7 @@
           <p><strong>WHATSAPP / CALL:</strong></p>
           <p class="phone-number">
             <i class="bi bi-whatsapp"></i>
-            <a href="https://wa.me/19172036999" class="text-white text-decoration-none" target="_blank" rel="noopener">US +1 (917) 203-6999</a>
-          </p>
-          <p class="phone-number">
-            <i class="bi bi-whatsapp"></i>
-            <a href="https://wa.me/923344066429" class="text-white text-decoration-none" target="_blank" rel="noopener">PK +92-334-4066429</a>
+            <a href="https://wa.me/923344066429" class="text-white text-decoration-none" target="_blank" rel="noopener">+92-334-4066429</a>
           </p>
           <p><strong>GET IN TOUCH:</strong></p>
           <p><i class="bi bi-envelope-fill"></i> <a href="mailto:info@roohulquranacademy.com" class="text-white text-decoration-none">info@roohulquranacademy.com</a></p>
@@ -126,8 +122,8 @@
             <span class="sr-only">Visit us on Instagram</span>
             <i class="bi bi-instagram text-black"></i>
           </a>
-          <a href="https://wa.me/19172036999" class="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp USA">
-            <span class="sr-only">Chat with us on WhatsApp USA</span>
+          <a href="https://wa.me/923344066429" class="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+            <span class="sr-only">Chat with us on WhatsApp</span>
             <i class="bi bi-whatsapp text-black"></i>
           </a>
         </div>

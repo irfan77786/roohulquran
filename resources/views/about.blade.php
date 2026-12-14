@@ -468,9 +468,9 @@ certified teachers, flexible timings')
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "+1-917-203-6999",
+        "telephone": "+92-334-4066429",
         "contactType": "Customer Support",
-        "areaServed": "US",
+        "areaServed": "Worldwide",
         "availableLanguage": ["English", "Urdu", "Arabic"]
       }
     ]

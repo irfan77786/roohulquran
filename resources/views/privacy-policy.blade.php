@@ -133,10 +133,8 @@
                 You can ask us to delete your personal information at any time. Send a request by email to
                 <a href="mailto:info@roohulquranacademy.com">info@roohulquranacademy.com</a>
                 or WhatsApp us at
-                <a href="https://wa.me/19172036999" target="_blank" rel="noopener">+1 (917) 203-6999</a>
-                (USA) or
-                <a href="https://wa.me/923344066429" target="_blank" rel="noopener">+92-334-4066429</a>
-                (Pakistan). Please include the name and WhatsApp number you used so we can find your record.
+                <a href="https://wa.me/923344066429" target="_blank" rel="noopener">+92-334-4066429</a>.
+                Please include the name and WhatsApp number you used so we can find your record.
                 We will process deletion requests as soon as reasonably possible.
             </p>
 
